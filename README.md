@@ -7,6 +7,7 @@
 | `01_path_planning/` | A* path planning |
 | `02_area_coverage/` | Area coverage |
 | `03_local_mapping/` | Local mapping |
+| `04_multi_agent_cooperation/` | Multi-agent cooperation |
 
 ### 1. Clone the repository
 
