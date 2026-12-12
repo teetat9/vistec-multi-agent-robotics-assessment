@@ -4,7 +4,6 @@
 
 | Folder | Task |
 |---|---|
-| `environment/` | Shared grid map environment |
 | `01_path_planning/` | A* path planning |
 | `02_area_coverage/` | Area coverage |
 
