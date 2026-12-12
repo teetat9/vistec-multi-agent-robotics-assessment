@@ -6,6 +6,7 @@
 |---|---|
 | `01_path_planning/` | A* path planning |
 | `02_area_coverage/` | Area coverage |
+| `03_local_mapping/` | Local mapping |
 
 ### 1. Clone the repository
 
@@ -43,3 +44,11 @@ python 02_area_coverage/coverage.py
 ```
 
 Implementation of an area coverage algorithm to systematically visit all reachable free cells while avoiding obstacles.
+
+### 3. Multi-Agent Information Sharing
+
+```bash
+python 03_local_mapping/local_mapping.py
+```
+
+Implementation of how each robot agent get its local information while sharing its own knowledge to another agent within its communication range.
