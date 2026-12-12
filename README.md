@@ -52,3 +52,11 @@ python 03_local_mapping/local_mapping.py
 ```
 
 Implementation of how each robot agent get its local information while sharing its own knowledge to another agent within its communication range.
+
+### 4. Multi-Agent Market-Based Mechanism Simulation
+
+```bash
+python 04_multi_agent_cooperation/cooperation.py
+```
+
+Implementation of the Market-Based (Auction) Protocol. Simulating how robot agents compete and find the lowest cost for the system to perform.
